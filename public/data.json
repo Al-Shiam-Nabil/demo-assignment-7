@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1001,
+    "title": "Account Login Problem",
+    "description": "User cannot access their account despite multiple password reset attempts. Immediate assistance needed.",
+    "customer": "Liam Anderson",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "05/04/2024"
+  },
+  {
+    "id": 1002,
+    "title": "Payment Declined Issue",
+    "description": "Customer tried paying with MasterCard ending 5678 but payment keeps failing. Please investigate urgently.",
+    "customer": "Emma Roberts",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "12/04/2024"
+  },
+  {
+    "id": 1003,
+    "title": "Invoice Download Error",
+    "description": "User is unable to download the latest invoice from their account dashboard. Needs quick resolution.",
+    "customer": "Noah Thompson",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "18/04/2024"
+  },
+  {
+    "id": 1004,
+    "title": "Billing Address Mismatch",
+    "description": "User updated billing address but old city still shows on invoices. Action required promptly.",
+    "customer": "Ava Martinez",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "20/04/2024"
+  },
+  {
+    "id": 1005,
+    "title": "App Crashes on Startup",
+    "description": "Mobile app crashes immediately on launch on iOS 17 devices. Needs urgent attention.",
+    "customer": "Ethan Walker",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "22/04/2024"
+  },
+  {
+    "id": 1006,
+    "title": "Pending Refund Request",
+    "description": "Customer requested a refund last month but has not received any confirmation. Kindly resolve quickly.",
+    "customer": "Mia Scott",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "25/04/2024"
+  },
+  {
+    "id": 1007,
+    "title": "2FA Code Not Received",
+    "description": "User is not receiving two-factor authentication codes on their registered phone. Immediate fix needed.",
+    "customer": "Lucas Evans",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "27/04/2024"
+  },
+  {
+    "id": 1008,
+    "title": "Profile Picture Upload Error",
+    "description": "Uploading a new profile picture fails with an unknown error. Please assist the user promptly.",
+    "customer": "Charlotte Young",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "28/04/2024"
+  },
+  {
+    "id": 1009,
+    "title": "Subscription Renewal Issue",
+    "description": "Auto-renewal toggle for subscription is disabled and cannot be activated. Needs immediate resolution.",
+    "customer": "Mason Hill",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "29/04/2024"
+  },
+  {
+    "id": 1010,
+    "title": "Missing Order Email",
+    "description": "Customer did not receive order confirmation email despite successful payment. Assistance required urgently.",
+    "customer": "Amelia Lewis",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "30/04/2024"
+  },
+  {
+    "id": 1011,
+    "title": "OTP Login Failure",
+    "description": "User cannot receive OTP codes while logging in with two-factor authentication enabled. Immediate help needed.",
+    "customer": "Logan King",
+    "priority": "HIGH",
+    "status": "Open",
+    "createdAt": "01/05/2024"
+  },
+  {
+    "id": 1012,
+    "title": "Broken Help Links",
+    "description": "Multiple links on the Help page are resulting in 404 errors, need correction urgently.",
+    "customer": "Harper Wright",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "02/05/2024"
+  },
+  {
+    "id": 1013,
+    "title": "Shipping Delay Notice",
+    "description": "Customer reports that their order shipment is delayed by more than a week. Please resolve quickly.",
+    "customer": "Evelyn Parker",
+    "priority": "MEDIUM",
+    "status": "Open",
+    "createdAt": "03/05/2024"
+  },
+  {
+    "id": 1014,
+    "title": "Coupon Code Not Working",
+    "description": "User is unable to apply a valid coupon code during checkout. Kindly fix as soon as possible.",
+    "customer": "Benjamin Cooper",
+    "priority": "LOW",
+    "status": "Open",
+    "createdAt": "04/05/2024"
+  }
+]

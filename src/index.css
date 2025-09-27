@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  max-width: 1600px;
+  margin-inline: auto;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}
